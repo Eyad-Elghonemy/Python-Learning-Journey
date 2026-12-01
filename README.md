@@ -130,7 +130,7 @@ jupyter notebook
 
 - Some scripts reference local file paths (e.g. `C:\Users\...`) from when they were written and tested on a local machine — they're kept as-is for learning reference.
 - A couple of original files were blank in my notes and were left out of this repo.
-- Assignments are organized by the topic they follow, not by number order — check the folder name to match it to its topic.
+- Assignments are organized by the topic they follow, not by number order — check the folder name to match it to its topic
 
 ---
 
